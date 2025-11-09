@@ -1,0 +1,69 @@
+:root{
+  /* palette - بني + أحمر (تقدر تبدل القيم) */
+  --bg: #f6f2ef;           /* خلفية الصفحة */
+  --surface: #fff8f5;      /* بطاقات و ورق */
+  --text: #2b1e17;         /* نص أساسي - بني غامق */
+  --muted: #7a5a50;        /* نص ثانوي */
+  --primary: #8b2b2b;      /* أحمر قوي (أزرار/روابط) */
+  --primary-variant: #6f2626;
+  --accent: #c77b4d;       /* لمسة برونزية/برتقالي */
+  --border: rgba(43,30,23,0.08);
+  --success: #2f8f4b;
+  --danger: #cc3333;
+  --glass: rgba(255,255,255,0.6);
+  --shadow: 0 6px 18px rgba(43,30,23,0.06);
+
+  /* مساحة و تايبو */
+  --radius: 12px;
+  --padding: 16px;
+  --max-width: 1100px;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: 0;
+}
+html {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400; /* Valeur corrigée : remplace <weight> par un nombre (ex : 400, 500, 700) */
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+}
+.home{
+    width: 100px; 
+    height: 100vh;
+    background-color: var(--bgcolor-1);
+}
+.sapan{
+    color: #c77b4d;
+}
+h2{
+    font: size 2.2em;
+    letter-spacing:0.12rem ;
+    color: aqua;
+    cursor: pointer;
+}
+nav{
+    padding-top: 2.2rem;
+    padding-left: var(--padding);
+    padding-right: var(--padding);
+    display: flex; 
+    justify-content: space-between;
+    align-items: center;
+}
+nav ul li {
+    list-style: none;
+    display: inline-block;
+    margin: 0.8rem;
+
+}
+nav ul li a{
+    color:var(--lightcolor) ;
+    text-decoration: none ;
+    text-transform: capitalize;
+    transition: 0.4s;
+}
+nav ul li a{
+    color: var(--primarycolor);
+}
